@@ -1,0 +1,128 @@
+.certification-page {
+  padding: 20px 0 60px 0;
+}
+
+.cert-header {
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cert-provider-badge {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.2);
+  color: var(--primary-glow);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.cert-header h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.cert-header p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+}
+
+.cert-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .cert-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.syllabus-section, .materials-section {
+  padding: 30px;
+}
+
+.syllabus-section h2, .materials-section h2 {
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 15px;
+}
+
+.syllabus-list {
+  list-style: none;
+}
+
+.syllabus-item {
+  margin-bottom: 25px;
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid var(--glass-border);
+}
+
+.syllabus-item::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary-glow);
+}
+
+.syllabus-item h4 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: var(--text-primary);
+}
+
+.syllabus-item p {
+  color: var(--text-secondary);
+}
+
+.materials-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.material-card {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.material-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(5px);
+}
+
+.material-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  margin-right: 15px;
+}
+
+.material-icon.video { background: #ef4444; }
+.material-icon.pdf { background: #eab308; }
+.material-icon.notes { background: #3b82f6; }
+
+.material-info h4 {
+  margin-bottom: 5px;
+  color: var(--text-primary);
+}
+
+.material-info span {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
